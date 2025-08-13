@@ -40,3 +40,19 @@
 .read-the-docs {
   color: #888;
 }
+
+.btn {
+  background-color: #176d7c; /* azul bebê */
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5px;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background-color: #042436; 
+}
